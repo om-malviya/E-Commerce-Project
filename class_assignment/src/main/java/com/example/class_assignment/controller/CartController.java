@@ -13,9 +13,9 @@ public class CartController {
 
     private final CartService cartService;
 
-    // public CartController(CartService cartService) {
-    //     this.cartService = cartService;
-    // }
+    public CartController(CartService cartService) {
+        this.cartService = cartService;
+    }
 
     @PostMapping("/add")
     public CartItem add(@RequestBody AddToCartRequest request) {
